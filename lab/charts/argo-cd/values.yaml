@@ -957,6 +957,13 @@ controller:
     # -- Metrics container port
     metrics: 8082
 
+  ## Application controller headless service configuration
+  service:
+    # -- Application controller service annotations
+    annotations: {}
+    # -- Application controller service labels
+    labels: {}
+
   # -- Host Network for application controller pods
   hostNetwork: false
 
@@ -1679,7 +1686,7 @@ redis:
       # -- Repository to use for the redis-exporter
       repository: ghcr.io/oliver006/redis_exporter
       # -- Tag to use for the redis-exporter
-      tag: v1.97.0
+      tag: v1.99.0
       # -- Image pull policy for the redis-exporter
       # @default -- `""` (defaults to global.image.imagePullPolicy)
       imagePullPolicy: ""
@@ -1972,7 +1979,7 @@ redis-ha:
     # -- Repository to use for the redis-exporter
     image: ghcr.io/oliver006/redis_exporter
     # -- Tag to use for the redis-exporter
-    tag: v1.97.0
+    tag: v1.99.0
   persistentVolume:
     # -- Configures persistence on Redis nodes
     enabled: false
