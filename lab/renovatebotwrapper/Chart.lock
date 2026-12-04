@@ -1,7 +1,7 @@
 dependencies:
 - name: argo-cd
   repository: https://argoproj.github.io/argo-helm
-  version: 10.18.4
+  version: 10.20.0
 - name: cert-manager
   repository: https://charts.jetstack.io
   version: v1.21.3
@@ -29,5 +29,5 @@ dependencies:
 - name: traefik
   repository: https://traefik.github.io/charts
   version: 43.0.0
-digest: sha256:74bfdc459b4a8b14d67bad5b5c69cda8447a5c2bbbc557b0a78b06fc33c494b1
-generated: "2026-12-04T06:13:43.907619929Z"
+digest: sha256:591d935399bd55007883e1d78ff12960215e6a4067b47c406b5bfbab3ee4181a
+generated: "2026-12-04T06:18:23.748881297Z"
