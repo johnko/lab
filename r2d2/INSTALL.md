@@ -47,6 +47,17 @@ network:
       dhcp4: true
 ```
 
+## mDNS / Bonjour
+
+```bash
+tmux
+sudo -i
+apt update
+apt install avahi-daemon libnss-mdns
+systemctl enable --now avahi-daemon
+systemctl status avahi-daemon
+```
+
 ## OpenStack
 
 - Install https://canonical.com/openstack/docs/latest/tutorial/get-started-with-openstack/
