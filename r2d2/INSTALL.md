@@ -46,3 +46,17 @@ network:
           password: "WIFI_PASSWORD"
       dhcp4: true
 ```
+
+## OpenStack
+
+- Install https://canonical.com/openstack/docs/latest/tutorial/get-started-with-openstack/
+- Secrets service https://canonical.com/openstack/docs/latest/how-to/features/secrets/
+- Encrypted storage with secrets service
+  - https://docs.openstack.org/security-guide/tenant-data/data-encryption.html
+  - https://docs.redhat.com/en/documentation/red_hat_openstack_platform/17.1/html/managing_secrets_with_the_key_manager_service/assembly-encrypting-validating-openstack-services_rhosp
+
+## Virtual Machines
+
+- Linux worker with hermes / pi
+- Linux CI / Github Runner
+- Kubernetes simple test cluster
