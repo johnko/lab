@@ -1,7 +1,7 @@
 annotations:
   artifacthub.io/changes: |
-    - kind: changed
-      description: The chart repository (https://github.com/coredns/helm) is the first entry in sources, so helm push sets it as the OCI chart's org.opencontainers.image.source annotation and Renovate finds the chart's release notes
+    - kind: fixed
+      description: extraSecrets are mounted with mode 0444 by default instead of 400 (decimal, so 0620), which the non-root CoreDNS user could not read
 apiVersion: v2
 appVersion: 1.14.7
 description: CoreDNS is a DNS server that chains plugins and provides Kubernetes DNS
@@ -22,4 +22,4 @@ sources:
 - https://github.com/coredns/helm
 - https://github.com/coredns/coredns
 type: application
-version: 1.50.8
+version: 1.50.10
