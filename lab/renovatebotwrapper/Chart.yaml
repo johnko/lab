@@ -16,15 +16,15 @@ dependencies:
     version: 1.50.8
   - name: base
     # istio
-    repository: https://istio-release.storage.googleapis.com/charts
+    repository: https://blob.istio.io/istio-release/charts
     version: 1.30.8
   - name: istiod
     # istio
-    repository: https://istio-release.storage.googleapis.com/charts
+    repository: https://blob.istio.io/istio-release/charts
     version: 1.30.8
   - name: gateway
     # istio
-    repository: https://istio-release.storage.googleapis.com/charts
+    repository: https://blob.istio.io/istio-release/charts
     version: 1.30.8
   - name: metrics-server
     repository: https://kubernetes-sigs.github.io/metrics-server/
