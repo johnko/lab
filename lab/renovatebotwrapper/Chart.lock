@@ -22,12 +22,12 @@ dependencies:
   version: 3.14.0
 - name: openfaas
   repository: https://openfaas.github.io/faas-netes/
-  version: 15.0.18
+  version: 15.0.19
 - name: pihole
   repository: https://mojo2600.github.io/pihole-kubernetes/
   version: 2.39.0
 - name: traefik
   repository: https://traefik.github.io/charts
   version: 43.3.1
-digest: sha256:760999a554628d3956becdf32a7050b82a2d44f2180df8c146cff400bc8e145a
-generated: "2026-12-29T08:08:48.497774026Z"
+digest: sha256:342ce2b70b2f5275d6d01aafb633b825b8acd37c8802927e19563d2ff4daa355
+generated: "2026-12-29T08:14:24.785200763Z"

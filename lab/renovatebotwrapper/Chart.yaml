@@ -31,7 +31,7 @@ dependencies:
     version: 3.14.0
   - name: openfaas
     repository: https://openfaas.github.io/faas-netes/
-    version: 15.0.18
+    version: 15.0.19
   - name: pihole
     repository: https://mojo2600.github.io/pihole-kubernetes/
     version: 2.39.0
