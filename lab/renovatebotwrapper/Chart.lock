@@ -4,7 +4,7 @@ dependencies:
   version: 10.20.12
 - name: cert-manager
   repository: https://charts.jetstack.io
-  version: v1.21.3
+  version: v1.22.0
 - name: coredns
   repository: https://coredns.github.io/helm
   version: 1.50.10
@@ -29,5 +29,5 @@ dependencies:
 - name: traefik
   repository: https://traefik.github.io/charts
   version: 43.3.1
-digest: sha256:342ce2b70b2f5275d6d01aafb633b825b8acd37c8802927e19563d2ff4daa355
-generated: "2026-12-29T08:14:24.785200763Z"
+digest: sha256:d43926c4888e8a81bf6313e52f3826c0724718093a764a45801650d79ecb2219
+generated: "2026-12-29T08:16:28.255388416Z"
