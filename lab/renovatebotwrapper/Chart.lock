@@ -9,13 +9,13 @@ dependencies:
   repository: https://coredns.github.io/helm
   version: 1.50.8
 - name: base
-  repository: https://istio-release.storage.googleapis.com/charts
+  repository: https://blob.istio.io/istio-release/charts
   version: 1.30.8
 - name: istiod
-  repository: https://istio-release.storage.googleapis.com/charts
+  repository: https://blob.istio.io/istio-release/charts
   version: 1.30.8
 - name: gateway
-  repository: https://istio-release.storage.googleapis.com/charts
+  repository: https://blob.istio.io/istio-release/charts
   version: 1.30.8
 - name: metrics-server
   repository: https://kubernetes-sigs.github.io/metrics-server/
