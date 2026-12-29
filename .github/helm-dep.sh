@@ -7,7 +7,7 @@ if git diff --name-only | grep lab/renovatebotwrapper; then
 
   helm repo add argo https://argoproj.github.io/argo-helm
   helm repo add coredns https://coredns.github.io/helm
-  helm repo add istio https://istio-release.storage.googleapis.com/charts
+  helm repo add istio https://blob.istio.io/istio-release/charts
   helm repo add jetstack https://charts.jetstack.io
   helm repo add metrics-server https://kubernetes-sigs.github.io/metrics-server/
   helm repo add mojo2600 https://mojo2600.github.io/pihole-kubernetes/
