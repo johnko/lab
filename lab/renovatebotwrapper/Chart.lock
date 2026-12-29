@@ -10,13 +10,13 @@ dependencies:
   version: 1.50.10
 - name: base
   repository: https://blob.istio.io/istio-release/charts
-  version: 1.30.8
+  version: 1.32.2
 - name: istiod
   repository: https://blob.istio.io/istio-release/charts
-  version: 1.30.8
+  version: 1.32.2
 - name: gateway
   repository: https://blob.istio.io/istio-release/charts
-  version: 1.30.8
+  version: 1.32.2
 - name: metrics-server
   repository: https://kubernetes-sigs.github.io/metrics-server/
   version: 3.14.0
@@ -29,5 +29,5 @@ dependencies:
 - name: traefik
   repository: https://traefik.github.io/charts
   version: 43.3.1
-digest: sha256:57bd2b06e1622fe98cae9e81cad67bd98569305b59b6e0c8b322e68c579ea9ec
-generated: "2026-12-29T08:04:03.024163528Z"
+digest: sha256:760999a554628d3956becdf32a7050b82a2d44f2180df8c146cff400bc8e145a
+generated: "2026-12-29T08:08:48.497774026Z"
